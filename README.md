@@ -1,4 +1,7 @@
-<img src="koi/koi.gif" width="100%" alt="My koi" />
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi" />
+</p>
+
 ## Hey, I'm Bharat 👋
  
 Backend engineer in Tokyo. By day I work on the cart, pricing and checkout systems at Fast Retailing (Uniqlo), where I lead the Basket team. The stuff that has to stay correct when millions of people are trying to buy things at once.
